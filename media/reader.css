@@ -119,19 +119,6 @@ a:hover {
 .yomu-table {
   overflow-x: auto;
   margin: 1em 0;
-  /*
-   * 横に続きがある側の端に影を出す。影（scroll）は枠に固定し、背景色の覆い（local）は表と一緒に動く。
-   * 端までスクロールすると覆いが影に重なって消えるので、続きが無い側には影が出ない
-   */
-  background:
-    linear-gradient(to right, var(--yomu-bg) 40%, transparent) left / 3em 100% no-repeat local,
-    linear-gradient(to left, var(--yomu-bg) 40%, transparent) right / 3em 100% no-repeat local,
-    radial-gradient(farthest-side at 0 50%, var(--table-shadow), transparent) left / 1.2em 100%
-      no-repeat scroll,
-    radial-gradient(farthest-side at 100% 50%, var(--table-shadow), transparent) right / 1.2em 100%
-      no-repeat scroll;
-  /* テーマで上書きするものではないので --yomu- を付けない */
-  --table-shadow: color-mix(in srgb, var(--yomu-fg) 35%, transparent);
 }
 
 .yomu-table > table {

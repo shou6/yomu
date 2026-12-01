@@ -22,7 +22,7 @@ It is a viewer, not an editor: when you want to edit, open the file in the regul
 - **Folding long code**: code blocks longer than 20 lines are folded, with a button to show the rest. Change the limit with `yomu.code.foldLines`.
 - **Focus mode**: dims everything except the block you are reading. Toggle it with **Yomu: Toggle Focus Mode** (`Ctrl+Alt+F` / `Cmd+Alt+F`) or `yomu.focusMode`.
 - **Body width and margins**: the body fills the window except for the left and right margins, which are a percentage of the window width, so the body grows and shrinks with the window. Change the margins and the maximum width from the reader with the title bar button, or widen and narrow the body with `Ctrl+Alt+]` and `Ctrl+Alt+[` (`Cmd+Alt+]` / `Cmd+Alt+[` on macOS). The values are saved to `yomu.layout.margin` and `yomu.layout.maxWidth`.
-- **Wide tables**: a table stays within the body width. If it has too many columns to fit, only the table scrolls sideways, with a shadow on the side that continues. Short cells stay on one line.
+- **Wide tables**: a table stays within the body width. If it has too many columns to fit, only the table scrolls sideways. Short cells stay on one line.
 - **Copy code**: hover over a code block and click **Copy**.
 - **Zoom**: click an image or a Mermaid diagram to view it full screen. Scroll to zoom, drag to pan, double-click to fit, Esc to close.
 - **Live update**: editing and saving the file in the text editor updates the reader tab.

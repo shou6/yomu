@@ -70,10 +70,9 @@ suite('reader.css: 列の多い表', () => {
     assert.match(wrapper, /overflow-x:\s*auto/);
   });
 
-  test('横に続きがある側の端に影を出し、表が切れているのではなく続いていると分かるようにする', () => {
-    // 影は scroll、それを隠す背景色の覆いは local で描く。端までスクロールすると覆いが影に重なって消える
+  test('枠の端に影を出さない（表の上にかかって見苦しい。続きはスクロールバーで示す）', () => {
     const wrapper = rule('.yomu-table') ?? '';
-    assert.match(wrapper, /background:[^;]*\blocal\b[^;]*\bscroll\b/);
+    assert.doesNotMatch(wrapper, /gradient|shadow/);
   });
 
   test('枠の横のスクロールバーは常に見せ、スクロールできることが分かるようにする', () => {
