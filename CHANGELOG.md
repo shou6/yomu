@@ -3,6 +3,12 @@
 All notable changes to this extension are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.5.1]
+
+### Fixed
+
+- Wide tables no longer show a shadow on the edge that continues. The scrollbar shows that the table scrolls sideways.
+
 ## [0.5.0]
 
 ### Added
